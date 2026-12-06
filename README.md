@@ -123,7 +123,7 @@ LICENSE                      MIT
 
 - Lint: `npx.cmd --yes markdownlint-cli2 "**/*.md"` (config in `.markdownlint-cli2.jsonc`).
 - Link check: CI runs [lychee](https://github.com/lycheeverse/lychee) on all Markdown files.
-- CI (`.github/workflows/ci.yml`) runs both on every push and pull request to `master`.
+- CI (`.github/workflows/ci.yml`) runs both on every push and pull request to `main`.
 
 There is no code, so there are no tests.
 
@@ -132,4 +132,4 @@ There is no code, so there are no tests.
 - The server's IP address and hostname were removed from this README in 2026 (the AWS instance
   expired years ago). They are still visible in older commits; no keys or passwords were ever
   committed.
-- The default branch is `master`.
+- The default branch is `main`.

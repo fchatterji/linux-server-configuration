@@ -15,7 +15,7 @@ on AWS was hardened and set up to serve the item-catalog app with Apache, mod_ws
 
 - `README.md` is the whole project: the original 2016 write-up, reorganised into the standard
   sections, with **Note (2026)** callouts giving modern equivalents for outdated steps.
-- `.github/workflows/ci.yml` runs markdownlint and lychee on push and PR to `master`.
+- `.github/workflows/ci.yml` runs markdownlint and lychee on push and PR to `main`.
 
 ## Conventions
 
@@ -28,4 +28,4 @@ on AWS was hardened and set up to serve the item-catalog app with Apache, mod_ws
 
 - Public repo. Never add IP addresses, hostnames, SSH keys, passwords or other secrets. The old
   server's IP and hostname are still in git history; don't rewrite history.
-- Default branch is `master`. Commit on `master` and push; no force-push.
+- Default branch is `main`. Commit on `main` and push; no force-push.
