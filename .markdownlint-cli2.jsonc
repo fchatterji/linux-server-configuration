@@ -1,0 +1,8 @@
+{
+  "config": {
+    "default": true,
+    // Long URLs and table rows make a hard line limit impractical.
+    "MD013": false
+  },
+  "ignores": ["node_modules/**"]
+}
