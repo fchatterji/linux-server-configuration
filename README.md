@@ -4,8 +4,7 @@ Fully updated and secured webserver, hosting the backend of the item_catalog web
 
 ## Description
 
-This readme details the setup process for the webserver. The backend of the item_catalog web application is reachable at this url: 
-http://***REMOVED***/
+This readme details the setup process for the webserver. The backend of the item_catalog web application was served from a temporary AWS EC2 instance (address removed; the instance no longer exists).
 
 The webserver is installed on a linux distribution, on a virtual machine. 
 
@@ -14,17 +13,15 @@ The webserver is installed on a linux distribution, on a virtual machine.
 ## Project Access
 #### IP address
 
-**`***REMOVED***`**
+*Removed: the instance no longer exists.*
 
 #### SSH Port
 
 **`2200`**
 
 #### Web Application URL
-http://***REMOVED***/  
 
-* AWS-Server: 
-http://***REMOVED***/
+*Removed: the instance no longer exists.*
  
 ## Installed Packages
 
