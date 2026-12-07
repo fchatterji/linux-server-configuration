@@ -27,5 +27,5 @@ on AWS was hardened and set up to serve the item-catalog app with Apache, mod_ws
 ## Rules
 
 - Public repo. Never add IP addresses, hostnames, SSH keys, passwords or other secrets. The old
-  server's IP and hostname are still in git history; don't rewrite history.
+  server's public IPs and hostnames were purged from git history in 2026.
 - Default branch is `main`. Commit on `main` and push; no force-push.
